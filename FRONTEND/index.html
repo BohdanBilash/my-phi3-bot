@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My AI Chat Bot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section class="interface-container">
+        <header>
+            <h1>My AI Chat Bot</h1>
+            <nav>
+                <a href="#">SYSTEM STATUS: ONLINE</a>
+            </nav>
+        </header>
+        <button id="chat_toggle">CLICK ME!</button>
+        <main>
+            <header class="terminal-header">
+                <h3>TERMINAL</h3>
+            </header>
+            <aside id="chat_box"></aside>
+            <form id="chat_input">
+                <input type="text" id="user_input" placeholder="Awaiting command..." required autocomplete="off">
+                <button type="submit">EXECUTE</button>
+            </form>
+        </main>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
